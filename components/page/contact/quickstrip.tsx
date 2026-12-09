@@ -7,7 +7,7 @@ const QuickStrip = () => {
     return (
         <section className="py-8 sm:py-10">
             <Container>
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
                     <a
                         href={getWhatsAppUrl(siteConfig.whatsappNumber)}
                         target="_blank"
@@ -20,7 +20,7 @@ const QuickStrip = () => {
                         <div>
                             <p className="text-[11px] uppercase font-bold tracking-wider text-emerald-200">Instant WhatsApp</p>
                             <p className="font-heading font-bold text-base text-white mt-0.5">Chat Directly Now</p>
-                            <p className="text-xs text-emerald-100">{siteConfig.whatsappNumber}</p>
+                            <p className="text-xs text-emerald-100">{siteConfig.officePhone}</p>
                         </div>
                     </a>
 

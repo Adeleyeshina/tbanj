@@ -16,29 +16,30 @@ export const GeouthpexLogo: React.FC<GeouthpexLogoProps> = ({
     className,
 }) => {
     const isLightText = variant === 'light'
-    const pxSize = size === 'sm' ? 40 : 44
 
     return (
-        <div className={cn('inline-flex items-center gap-3', className)}>
+        <div className={cn('inline-flex items-center gap-2 sm:gap-3', className)}>
             <div
-                className="relative rounded-full overflow-hidden shadow-md shrink-0 ring-1 ring-brand-accent/40 bg-[#061536]"
-                style={{ width: pxSize, height: pxSize }}
+                className={cn(
+                    'relative rounded-full overflow-hidden shadow-md shrink-0 ring-1 ring-brand-accent/40 bg-[#061536]',
+                    size === 'sm' ? 'w-9 h-9 sm:w-10 sm:h-10' : 'w-9 h-9 sm:w-11 sm:h-11'
+                )}
             >
                 <Image
                     src="/logo.png"
                     alt="Geouthpex Concept Logo"
                     fill
-                    sizes={`${pxSize}px`}
+                    sizes="44px"
                     className="object-cover"
                     priority
                 />
             </div>
 
-            <div className="flex flex-col text-left">
+            <div className="flex flex-col text-left min-w-0">
                 <span
                     className={cn(
-                        'font-heading font-extrabold tracking-tight leading-none',
-                        size === 'sm' ? 'text-lg sm:text-xl' : 'text-xl sm:text-2xl',
+                        'font-heading font-extrabold tracking-tight leading-none whitespace-nowrap',
+                        size === 'sm' ? 'text-base sm:text-xl' : 'text-base sm:text-xl md:text-2xl',
                         isLightText ? 'text-white' : 'text-neutral-900'
                     )}
                 >
@@ -47,7 +48,7 @@ export const GeouthpexLogo: React.FC<GeouthpexLogoProps> = ({
                 {showTagline && (
                     <span
                         className={cn(
-                            'text-[9.5px] tracking-[0.14em] uppercase font-semibold mt-1',
+                            'text-[8px] sm:text-[9.5px] tracking-[0.08em] sm:tracking-[0.14em] uppercase font-semibold mt-1 whitespace-nowrap',
                             isLightText ? 'text-neutral-400' : 'text-neutral-500'
                         )}
                     >

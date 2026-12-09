@@ -7,7 +7,7 @@ import { getWhatsAppUrl } from '@/lib/site-config'
 const CTABanner = () => {
     return (
         <CTASection
-            kicker="Verify • Plan • Document • Protect"
+            kicker="Verify • Document • Protect"
             title="Before You Pay for Any Land, Talk to Geouthpex Concept First."
             subtitle="Don't wait until ownership disputes arise. Contact us for land verification, registered survey plans, architectural designs, or direct property acquisition."
             variant="brand"

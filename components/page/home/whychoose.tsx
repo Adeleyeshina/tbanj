@@ -75,8 +75,8 @@ const WhyChoose = () => {
                                 key={service.title}
                                 className="bg-white p-7 rounded-2xl border border-neutral-200/80 shadow-sm space-y-4"
                             >
-                                <div className="flex items-start gap-4">
-                                    <div className={`w-12 h-12 rounded-2xl flex items-center justify-center shrink-0 ${service.accent}`}>
+                                <div className="space-y-3">
+                                    <div className={`w-12 h-12 rounded-2xl flex items-center justify-center ${service.accent}`}>
                                         <Icon className="w-6 h-6" />
                                     </div>
                                     <div className="space-y-1.5">
