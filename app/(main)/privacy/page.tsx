@@ -40,9 +40,9 @@ const sections = [
 ]
 
 export const metadata = {
-    title: 'Privacy Policy | Tbanj Apartment',
+    title: 'Privacy Policy | Geouthpex Concept',
     description:
-        'Learn how Tbanj Apartment collects, uses, and protects your personal information across our real estate and shortlet services in Nigeria.',
+        'Learn how Geouthpex Concept Nig. Ltd (BN: 7788245) collects, uses, and protects your personal information across our surveying, documentation, and real estate services.',
 }
 
 const PrivacyPolicy = () => {
@@ -51,7 +51,7 @@ const PrivacyPolicy = () => {
             <PageHero
                 kicker="Legal"
                 title="Privacy Policy"
-                subtitle="Your privacy matters. This policy explains how Tbanj Apartment collects, uses, and protects the information you share with us."
+                subtitle="Your privacy matters. This policy explains how Geouthpex Concept collects, uses, and protects the information you share with us."
             />
             <section className="py-16 sm:py-20">
                 <LegalPageContent sections={sections} />

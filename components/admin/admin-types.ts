@@ -57,10 +57,4 @@ export const EMPTY_FORM: PropertyFormData = {
     features: [],
     titleDocument: "Governor's Consent",
     furnishing: 'Semi-Furnished',
-    agent: {
-        name: '',
-        avatar: '',
-        whatsapp: '',
-        phone: '',
-    },
 }

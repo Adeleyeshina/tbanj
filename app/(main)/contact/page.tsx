@@ -5,9 +5,9 @@ import QuickStrip from '@/components/page/contact/quickstrip'
 import ContactContent from '@/components/page/contact/contactcontent'
 
 export const metadata: Metadata = {
-    title: 'Contact Us | Tbanj Apartment',
+    title: 'Contact Us | Geouthpex Concept',
     description:
-        'Book a property inspection, reserve a luxury shortlet, or reach our advisory team. Contact Tbanj Apartment via WhatsApp, phone, or our contact form.',
+        'Book a land verification, registered survey plan, architectural consultation, or property inspection with Geouthpex Concept via WhatsApp, phone, or our contact form.',
 }
 
 const Contact = () => {

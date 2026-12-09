@@ -558,12 +558,15 @@ const PropertyDetail: React.FC<PropertyDetailProps> = ({ property }) => {
                                     </span>
                                 </div>
                                 <a
-                                    href={getWhatsAppUrl(property.agent.whatsapp)}
+                                    href={getWhatsAppUrl(
+                                        siteConfig.whatsappNumber,
+                                        `Hello Geouthpex Concept, I would like to discuss financing options for [${property.pid}] ${property.title}.`
+                                    )}
                                     target="_blank"
                                     rel="noopener noreferrer nofollow"
                                     className="px-4 py-2 bg-brand-primary text-white rounded-xl text-xs font-bold hover:opacity-90 transition-opacity text-center"
                                 >
-                                    Discuss Mortgage Options
+                                    Discuss Financing Options
                                 </a>
                             </div>
                         </div>
@@ -572,31 +575,36 @@ const PropertyDetail: React.FC<PropertyDetailProps> = ({ property }) => {
 
                 {/* RIGHT COLUMN */}
                 <div className="lg:col-span-4 space-y-6 lg:sticky lg:top-24">
-                    {/* Contact Agent */}
+                    {/* Contact Owner / Geouthpex Concept */}
                     <div className="bg-white p-6 rounded-3xl border border-neutral-200 shadow-lg space-y-5">
                         <h3 className="font-heading font-bold text-lg text-neutral-900 flex items-center gap-2">
                             <Phone className="w-5 h-5 text-brand-primary" />
-                            <span>Contact Property Manager</span>
+                            <span>Contact Geouthpex Concept</span>
                         </h3>
 
-                        <div className="flex items-center gap-3.5 p-3.5 bg-neutral-50 rounded-2xl border border-neutral-200">
-                            <div className="relative w-13 h-13 rounded-2xl overflow-hidden border-2 border-white shadow-xs shrink-0" style={{ width: 52, height: 52 }}>
-                                <Image src={property.agent.avatar} alt={property.agent.name} fill sizes="52px" className="object-cover" />
+                        <div className="p-4 bg-neutral-50 rounded-2xl border border-neutral-200 space-y-1.5">
+                            <div className="flex items-center justify-between gap-2">
+                                <h4 className="font-heading font-bold text-sm text-neutral-900">
+                                    {siteConfig.legalName}
+                                </h4>
+                                <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-bold">
+                                    <ShieldCheck className="w-3 h-3" />
+                                    {siteConfig.bnNumber}
+                                </span>
                             </div>
-                            <div className="flex-1 min-w-0">
-                                <div className="flex items-center gap-1">
-                                    <h4 className="font-heading font-bold text-sm text-neutral-900 truncate">
-                                        {property.agent.name}
-                                    </h4>
-                                    <ShieldCheck className="w-4 h-4 text-emerald-600 shrink-0" />
-                                </div>
-                                <p className="text-[11px] text-neutral-500">Senior Real Estate Advisor</p>
-                                <p className="text-[11px] font-mono text-neutral-600 mt-0.5">{property.agent.phone || siteConfig.officePhone}</p>
-                            </div>
+                            <p className="text-[11px] text-neutral-500">
+                                Direct Owner &amp; Verified Documentation Desk
+                            </p>
+                            <p className="text-xs font-mono font-semibold text-neutral-700 pt-1">
+                                {siteConfig.officePhone} • {siteConfig.supportPhone}
+                            </p>
                         </div>
 
                         <a
-                            href={getWhatsAppUrl(property.agent.whatsapp)}
+                            href={getWhatsAppUrl(
+                                siteConfig.whatsappNumber,
+                                `Hello Geouthpex Concept, I am interested in [${property.pid}] ${property.title} in ${property.neighborhood}.`
+                            )}
                             target="_blank"
                             rel="noopener noreferrer nofollow"
                             className="w-full py-3.5 px-4 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-md transition-all flex items-center justify-center gap-2"
@@ -606,15 +614,15 @@ const PropertyDetail: React.FC<PropertyDetailProps> = ({ property }) => {
                         </a>
 
                         <a
-                            href={getCallUrl(property.agent.phone)}
+                            href={getCallUrl(siteConfig.officePhone)}
                             className="w-full py-3.5 px-4 rounded-2xl bg-neutral-900 hover:bg-neutral-800 text-white font-bold text-sm shadow-md transition-all flex items-center justify-center gap-2"
                         >
                             <Phone className="w-5 h-5 text-brand-accent" />
-                            <span>Call Owner / Agent Directly</span>
+                            <span>Call Owner Directly</span>
                         </a>
 
                         <div className="pt-2 text-center text-[11px] text-neutral-400">
-                            Instant response • No commission hidden fees
+                            Verified title &amp; survey • Direct owner consultation
                         </div>
                     </div>
 

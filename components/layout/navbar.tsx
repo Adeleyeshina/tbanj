@@ -1,10 +1,11 @@
 'use client'
 import Link from 'next/link';
-import { Building2, Heart, Calendar, Menu, X, ShieldCheck, } from 'lucide-react';
+import { Calendar, Menu, X } from 'lucide-react';
 import { navLinks } from './data';
 import { usePathname } from 'next/navigation';
 import { useState } from 'react';
 import MobileNav from './mobilenav';
+import { GeouthpexLogo } from '@/components/assets/brand/logo';
 
 
 const Navbar = () => {
@@ -23,19 +24,9 @@ const Navbar = () => {
                     <Link
                         href="/"
                         id="navbar-brand-logo"
-                        className="flex items-center gap-3 cursor-pointer group"
+                        className="flex items-center cursor-pointer group"
                     >
-                        <div className="w-11 h-11 rounded-xl bg-brand-primary text-white flex items-center justify-center shadow-md transition-transform group-hover:scale-105">
-                            <Building2 className="w-6 h-6" />
-                        </div>
-                        <div className="flex flex-col">
-                            <span className="font-heading font-extrabold text-xl sm:text-2xl tracking-tight text-neutral-900 leading-none">
-                                TBANJ <span className="text-brand-accent">APARTMENT</span>
-                            </span>
-                            <span className="text-[10px] tracking-widest uppercase font-semibold text-neutral-500 mt-1">
-                                Luxury Stays & Real Estate
-                            </span>
-                        </div>
+                        <GeouthpexLogo variant="dark" className="transition-transform group-hover:scale-[1.02]" />
                     </Link>
 
                     {/* Desktop Navigation Links */}
@@ -62,14 +53,13 @@ const Navbar = () => {
 
                     {/* Right Action Buttons */}
                     <div className="hidden sm:flex items-center space-x-3">
-
-                        <button
-                            onClick={() => handleBookClick}
+                        <Link
+                            href="/contact"
                             className="px-5 py-2.5 rounded-xl bg-brand-primary bg-brand-primary-hover text-white text-sm font-bold shadow-md hover:shadow-lg transition-all flex items-center gap-2"
                         >
                             <Calendar className="w-4 h-4" />
-                            <span>Book Inspection</span>
-                        </button>
+                            <span>Book Consultation</span>
+                        </Link>
                     </div>
 
                     {/* Mobile Menu Button */}

@@ -2,7 +2,6 @@
 import React, { useState } from 'react'
 import Link from 'next/link'
 import {
-    Building2,
     Phone,
     Mail,
     MapPin,
@@ -10,8 +9,10 @@ import {
     Send,
     ShieldCheck,
     MessageCircle,
-    Calendar,
+    Compass,
+    FileCheck,
 } from 'lucide-react'
+import { GeouthpexLogo } from '@/components/assets/brand/logo'
 import { WhatsApp } from '@/components/assets/brand/whatsapp'
 import { Instagram } from '@/components/assets/brand/instagram'
 import { Facebook } from '@/components/assets/brand/facebook'
@@ -21,13 +22,12 @@ import { getWhatsAppUrl, getCallUrl, siteConfig } from '@/lib/site-config'
 import Container from '@/components/ui/container'
 
 const exploreLinks = [
-    { label: 'Home Page', href: '/' },
-    { label: 'All Apartments & Duplexes', href: '/apartments' },
-    { label: 'Rentals Across Nigeria', href: '/apartments?purpose=for-rent' },
+    { label: 'Home', href: '/' },
+    { label: 'All Properties & Lands', href: '/apartments' },
     { label: 'Properties for Sale', href: '/apartments?purpose=for-sale' },
-    { label: 'Luxury Shortlets', href: '/apartments?purpose=shortlet' },
-    { label: 'About Our Brand', href: '/about' },
-    { label: 'Schedule an Inspection', href: '/contact' },
+    { label: 'Properties for Rent', href: '/apartments?purpose=for-rent' },
+    { label: 'About Geouthpex', href: '/about' },
+    { label: 'Book a Consultation', href: '/contact' },
 ]
 
 const socialLinks = [
@@ -59,13 +59,8 @@ const Footer = () => {
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-neutral-800">
                     {/* Column 1: Brand Story */}
                     <div className="lg:col-span-2 space-y-4">
-                        <Link href="/" className="flex items-center gap-3 cursor-pointer group inline-flex">
-                            <div className="w-10 h-10 rounded-xl bg-brand-primary text-white flex items-center justify-center shadow-lg">
-                                <Building2 className="w-5 h-5" />
-                            </div>
-                            <span className="font-heading font-extrabold text-2xl text-white tracking-tight">
-                                TBANJ <span className="text-brand-accent">APARTMENT</span>
-                            </span>
+                        <Link href="/" className="cursor-pointer group inline-flex">
+                            <GeouthpexLogo variant="light" size="sm" />
                         </Link>
                         <p className="text-sm text-neutral-400 leading-relaxed pr-6 max-w-md">
                             {siteConfig.description}
@@ -114,31 +109,31 @@ const Footer = () => {
                     {/* Column 3: Why Choose */}
                     <div>
                         <h4 className="font-heading font-bold text-xs mb-4 tracking-wide uppercase text-brand-accent">
-                            Why Tbanj
+                            Why Geouthpex
                         </h4>
                         <ul className="space-y-3 text-sm">
                             <li className="flex items-start gap-2.5">
                                 <ShieldCheck className="w-4 h-4 text-brand-accent shrink-0 mt-0.5" />
                                 <span className="text-neutral-300 leading-snug">
-                                    100% verified titles &amp; vetted listings
+                                    Land verification, charting &amp; title search before purchase
                                 </span>
                             </li>
                             <li className="flex items-start gap-2.5">
-                                <MapPin className="w-4 h-4 text-brand-accent shrink-0 mt-0.5" />
+                                <Compass className="w-4 h-4 text-brand-accent shrink-0 mt-0.5" />
                                 <span className="text-neutral-300 leading-snug">
-                                    Lagos, Ibadan, Abuja &amp; beyond — Nigeria-wide
+                                    Registered survey plans &amp; 2D/3D architectural designs
+                                </span>
+                            </li>
+                            <li className="flex items-start gap-2.5">
+                                <FileCheck className="w-4 h-4 text-brand-accent shrink-0 mt-0.5" />
+                                <span className="text-neutral-300 leading-snug">
+                                    C of O, Deed of Assignment &amp; documentation processing
                                 </span>
                             </li>
                             <li className="flex items-start gap-2.5">
                                 <MessageCircle className="w-4 h-4 text-brand-accent shrink-0 mt-0.5" />
                                 <span className="text-neutral-300 leading-snug">
-                                    Direct WhatsApp &amp; call to property managers
-                                </span>
-                            </li>
-                            <li className="flex items-start gap-2.5">
-                                <Calendar className="w-4 h-4 text-brand-accent shrink-0 mt-0.5" />
-                                <span className="text-neutral-300 leading-snug">
-                                    Effortless inspection booking nationwide
+                                    Direct WhatsApp &amp; phone line to Geouthpex Concept
                                 </span>
                             </li>
                         </ul>
@@ -212,7 +207,7 @@ const Footer = () => {
                 {/* Bottom Bar */}
                 <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
                     <div>
-                        © {new Date().getFullYear()} Tbanj Apartment Ltd. All rights reserved. Built with precision for luxury living.
+                        © {new Date().getFullYear()} Geouthpex Concept Nig. Ltd ({siteConfig.bnNumber}). All rights reserved.
                     </div>
 
                     <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2">

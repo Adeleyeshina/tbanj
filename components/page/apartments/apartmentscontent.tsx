@@ -21,16 +21,16 @@ const ApartmentsContent = () => {
                 <div className="flex items-center gap-2 text-xs font-semibold text-neutral-500">
                     <Link href="/" className="hover:text-neutral-800">Home</Link>
                     <span>/</span>
-                    <span className="text-brand-primary font-bold">Apartments &amp; Residences</span>
+                    <span className="text-brand-primary font-bold">Verified Properties &amp; Lands</span>
                 </div>
 
                 <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
                     <div>
                         <h1 className="font-heading font-extrabold text-2xl sm:text-4xl text-neutral-900 tracking-tight">
-                            Properties &amp; Luxury Apartments
+                            Verified Lands, Layouts &amp; Properties
                         </h1>
                         <p className="text-xs sm:text-sm text-neutral-500 mt-1 max-w-2xl">
-                            Explore verified apartments, penthouses, detached duplexes, and shortlets across Lagos, Ibadan, Abuja and beyond.
+                            Explore verified residential layouts, plots, duplexes, and apartments across Ibadan, Lagos, and beyond—backed by Geouthpex Concept charting and documentation.
                         </p>
                     </div>
                 </div>

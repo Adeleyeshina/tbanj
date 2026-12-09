@@ -10,10 +10,10 @@ const ContactHeader = () => {
                         Connect With Us
                     </span>
                     <h1 className="font-heading font-extrabold text-3xl sm:text-5xl text-neutral-900 tracking-tight">
-                        Book an Inspection or Speak with Our Team
+                        Verify Your Land or Book a Consultation
                     </h1>
                     <p className="text-xs sm:text-sm text-neutral-500 max-w-xl mx-auto">
-                        Whether you want to schedule an on-site viewing, book a shortlet, or ask legal questions, our executive advisors are ready to assist you.
+                        Whether you need pre-purchase land verification, a registered survey plan, 2D/3D architectural design, or a property inspection, reach Geouthpex Concept directly.
                     </p>
                 </div>
             </Container>

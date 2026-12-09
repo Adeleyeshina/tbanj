@@ -41,12 +41,12 @@ const FloatingActions = () => {
 
             <a
                 id="floating-whatsapp-btn"
-                href={getWhatsAppUrl(undefined, 'Hello Tbanj Apartment! I would like to make an enquiry about your luxury listings.')}
+                href={getWhatsAppUrl(undefined, 'Hello Geouthpex Concept! I would like to make an enquiry about your land, surveying, or property services.')}
                 target="_blank"
                 rel="noopener noreferrer nofollow"
                 className="group flex items-center gap-2.5 px-4 py-3 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white shadow-2xl hover:shadow-emerald-600/40 transition-all hover:scale-105"
-                title="Chat with Tbanj Concierge on WhatsApp"
-                aria-label="Chat with Tbanj Concierge on WhatsApp"
+                title="Chat with Geouthpex Concept on WhatsApp"
+                aria-label="Chat with Geouthpex Concept on WhatsApp"
             >
                 <WhatsApp className="w-6 h-6 shrink-0" />
                 <span className="font-bold text-xs pr-1 hidden sm:inline">WhatsApp Us</span>

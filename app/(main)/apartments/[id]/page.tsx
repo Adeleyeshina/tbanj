@@ -19,19 +19,19 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     const { id } = await params
     const property = properties.find((p) => p.id === id)
     if (!property) {
-        return { title: 'Listing Not Found | Tbanj Apartment' }
+        return { title: 'Listing Not Found | Geouthpex Concept' }
     }
     const badgeLabel =
         property.purpose === 'for-rent' ? 'For Rent'
         : property.purpose === 'for-sale' ? 'For Sale'
         : 'Shortlet'
     return {
-        title: `${property.title} | Tbanj Apartment`,
+        title: `${property.title} | Geouthpex Concept`,
         description:
             property.description ||
             property.tagline ||
-            `${badgeLabel} ${property.type} in ${property.neighborhood}${property.city ? `, ${property.city}` : ''}. ${property.bedrooms} bedrooms, ${property.bathrooms} bathrooms. ` +
-            `Contact Tbanj Apartment (${siteConfig.officePhone}) via WhatsApp to arrange a private inspection.`,
+            `${badgeLabel} ${property.type} in ${property.neighborhood}${property.city ? `, ${property.city}` : ''}. ` +
+            `Contact Geouthpex Concept (${siteConfig.officePhone}) via WhatsApp for land verification, survey details, or inspection.`,
     }
 }
 

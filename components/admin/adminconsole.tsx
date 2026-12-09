@@ -101,7 +101,7 @@ const AdminConsole = () => {
                 const newProperty: Property = {
                     ...payload,
                     id: `prop-${Date.now()}`,
-                    pid: `TB0${Math.floor(1000 + Math.random() * 9000)}`,
+                    pid: `GX0${Math.floor(1000 + Math.random() * 9000)}`,
                 }
                 setProperties((prev) => [newProperty, ...prev])
                 showToast('New luxury property published (UI only).')

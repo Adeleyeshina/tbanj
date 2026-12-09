@@ -40,7 +40,7 @@ const MobileNav: React.FC<MobileNavProps> = ({ isOpen, onClose }) => {
                     className="w-full py-3 rounded-xl bg-brand-primary text-white font-bold text-center flex items-center justify-center gap-2 shadow-md"
                 >
                     <Calendar className="w-4 h-4" />
-                    <span>Book Inspection</span>
+                    <span>Book Consultation</span>
                 </Link>
 
             </div>

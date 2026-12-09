@@ -7,30 +7,30 @@ import SectionHeading from '@/components/ui/section-heading'
 const pillars: { icon: LucideIcon; title: string; description: string; accent: string }[] = [
     {
         icon: ShieldCheck,
-        title: 'Legal Integrity',
+        title: 'Pre-Purchase Verification',
         description:
-            'Zero ambiguity. Every property document is examined at the Lands Bureau before any public listing.',
+            'We verify ownership status, government acquisition/encumbrances, survey plan authenticity, and boundary details before you pay.',
         accent: 'bg-emerald-100 text-emerald-800',
     },
     {
         icon: Sparkles,
-        title: 'Architectural Standard',
+        title: 'Genuine Survey & Charting',
         description:
-            'We only select residences that meet rigorous luxury standards: 24/7 power, premium fittings, and top security.',
+            'Accurate land surveying, topographic mapping, and registered survey plan preparation using modern surveying equipment.',
         accent: 'bg-amber-100 text-amber-800',
     },
     {
         icon: MessageCircle,
-        title: 'Direct Accessibility',
+        title: '2D/3D Design & Supervision',
         description:
-            'Real-time communication on WhatsApp and phone directly with assigned property managers.',
+            'Functional architectural and structural designs, building plan approvals, and end-to-end construction supervision.',
         accent: 'bg-indigo-100 text-indigo-800',
     },
     {
         icon: Award,
-        title: 'Dedicated Concierge',
+        title: 'Title & Documentation',
         description:
-            'From airport pickup coordination to private physical viewings and key handovers.',
+            'Complete processing and regularization for Certificate of Occupancy (C of O), Deed of Assignment, and Governor\'s Consent.',
         accent: 'bg-rose-100 text-rose-800',
     },
 ]
@@ -41,7 +41,7 @@ const Pillars = () => {
             <Container>
                 <SectionHeading
                     kicker="Core Principles"
-                    title="The Four Pillars of Tbanj Apartment"
+                    title="The Four Pillars of Geouthpex Concept"
                     className="mb-12"
                 />
 

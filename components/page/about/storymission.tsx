@@ -25,18 +25,18 @@ const StoryMission = () => {
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                     <div className="lg:col-span-6 space-y-6">
                         <span className="text-xs font-extrabold uppercase tracking-widest text-brand-accent">
-                            Our Vision
+                            Our Mission &amp; Purpose
                         </span>
                         <h2 className="font-heading font-extrabold text-2xl sm:text-4xl text-neutral-900 leading-tight">
-                            A Seamless Gateway to Prime Property and Shortlets
+                            Owning Land Is Not Enough — Document It Properly
                         </h2>
 
                         <p className="text-sm text-neutral-600 leading-relaxed">
-                            In a rapidly developing country like Nigeria, finding trustworthy, legally certified properties without endless broker hurdles can be challenging. Tbanj Apartment was built to eliminate this friction.
+                            Buying a property is only the first step, but proper documentation gives legal ownership and peace of mind. Many property owners face disputes, government acquisition issues, and difficulties selling or developing their land due to incomplete documentation.
                         </p>
 
                         <p className="text-sm text-neutral-600 leading-relaxed">
-                            Whether you are an expatriate seeking a secure waterfront penthouse in Ikoyi, a corporate executive booking a high-end shortlet in Lekki Phase 1 or Ibadan, or a diaspora investor securing high-yield assets, we provide guaranteed authenticity and direct communication.
+                            At Geouthpex Concept, we help property buyers and owners secure and regularize their land documents through professional verification, charting, title search, registered survey plan preparation, 2D/3D architectural design, and construction supervision.
                         </p>
 
                         <div className="grid grid-cols-2 gap-4 pt-2">
@@ -73,8 +73,8 @@ const StoryMission = () => {
                                 10+
                             </div>
                             <div>
-                                <p className="font-heading font-bold text-sm text-neutral-900">Years of Trust</p>
-                                <p className="text-xs text-neutral-500">Across prime Nigerian corridors</p>
+                                <p className="font-heading font-bold text-sm text-neutral-900">BN: 7788245</p>
+                                <p className="text-xs text-neutral-500">Registered Surveying &amp; Real Estate Firm</p>
                             </div>
                         </div>
                     </div>

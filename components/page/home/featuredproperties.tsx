@@ -15,9 +15,9 @@ const FeaturedProperties = () => {
                 <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-8 border-b border-neutral-200">
                     <SectionHeading
                         align="left"
-                        kicker="Hand-Picked Selection"
-                        title="Featured Luxury Residences"
-                        subtitle="Browse top-tier duplexes, penthouses, and shortlets in prime locations across Nigeria."
+                        kicker="Verified Portfolio"
+                        title="Featured Lands &amp; Properties"
+                        subtitle="Browse verified residential layouts, plots of land, and completed homes with genuine documentation."
                     />
 
                     <Link

@@ -9,9 +9,9 @@ import React from 'react'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-    title: 'Tbanj Apartment | Luxury Real Estate & Shortlets in Nigeria',
+    title: 'Geouthpex Concept | Surveying, Architecture, Documentation & Real Estate',
     description:
-        'Discover premium apartments, duplexes, penthouses, and shortlets across Lagos, Ibadan, Abuja and beyond with Tbanj Apartment.',
+        'Geouthpex Concept Nig. Ltd (BN: 7788245) — Genuine land surveying, registered survey plans, 2D/3D architectural design, property verification, and real estate investment in Nigeria.',
 }
 
 const Home = () => {

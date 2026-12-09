@@ -17,8 +17,8 @@ const fontDisplay = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "Tbanj Apartment | Luxury Real Estate",
-  description: "Discover premium apartments, duplexes, penthouses, and shortlets across Lagos, Ibadan and beyond with Tbanj Apartment.",
+  title: "Geouthpex Concept | Surveying, Architecture & Real Estate",
+  description: "Geouthpex Concept Nig. Ltd (BN: 7788245) — Genuine land surveying, registered survey plans, 2D/3D architectural design, property verification, documentation, and real estate in Nigeria.",
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

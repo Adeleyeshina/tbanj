@@ -7,9 +7,9 @@ import { getWhatsAppUrl } from '@/lib/site-config'
 const CTABanner = () => {
     return (
         <CTASection
-            kicker="Concierge Service"
-            title="Ready to View Your Next Luxury Apartment?"
-            subtitle="Contact our team today. We provide private showings, detailed floor plans, and expert area advisory across Nigeria."
+            kicker="Verify • Plan • Document • Protect"
+            title="Before You Pay for Any Land, Talk to Geouthpex Concept First."
+            subtitle="Don't wait until ownership disputes arise. Contact us for land verification, registered survey plans, architectural designs, or direct property acquisition."
             variant="brand"
             primaryAction={{
                 label: 'Chat on WhatsApp',
@@ -18,7 +18,7 @@ const CTABanner = () => {
                 icon: <WhatsApp className="w-4 h-4" />,
             }}
             secondaryAction={{
-                label: 'Book Inspection',
+                label: 'Book Consultation',
                 href: '/contact',
                 icon: <Calendar className="w-4 h-4 text-brand-accent" />,
             }}

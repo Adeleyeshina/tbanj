@@ -12,10 +12,11 @@ import {
     ChevronLeft,
     ChevronRight,
     Car,
+    ShieldCheck,
 } from 'lucide-react'
 import { cn } from '@/utils/cn'
 import { WhatsApp } from '@/components/assets/brand/whatsapp'
-import { getWhatsAppUrl, getCallUrl } from '@/lib/site-config'
+import { getWhatsAppUrl, getCallUrl, siteConfig } from '@/lib/site-config'
 
 export interface Property {
     id: string
@@ -48,9 +49,9 @@ export interface Property {
         nearestHospital?: string
         beachAccess?: string
     }
-    agent: {
-        name: string
-        avatar: string
+    agent?: {
+        name?: string
+        avatar?: string
         whatsapp?: string
         phone?: string
     }
@@ -75,17 +76,6 @@ const purposeBadge: Record<Property['purpose'], { label: string; bgClass: string
     'for-rent': { label: 'For Rent', bgClass: 'bg-emerald-600 text-white' },
     'for-sale': { label: 'For Sale', bgClass: 'bg-brand-primary text-white' },
     shortlet: { label: 'Shortlet', bgClass: 'bg-amber-500 text-white' },
-}
-
-const AgentAvatar: React.FC<{ src: string; alt: string; size?: number }> = ({ src, alt, size = 28 }) => {
-    return (
-        <span
-            className="relative inline-block overflow-hidden rounded-full border border-neutral-200 shrink-0 bg-neutral-100"
-            style={{ width: size, height: size }}
-        >
-            <Image src={src} alt={alt} fill sizes={`${size}px`} className="object-cover" />
-        </span>
-    )
 }
 
 export const PropertyCard: React.FC<PropertyCardProps> = ({
@@ -200,22 +190,25 @@ export const PropertyCard: React.FC<PropertyCardProps> = ({
     const actionButtons = (
         <div className="flex items-center gap-1.5 shrink-0">
             <a
-                href={getWhatsAppUrl(property.agent.whatsapp)}
+                href={getWhatsAppUrl(
+                    siteConfig.whatsappNumber,
+                    `Hello Geouthpex Concept, I am interested in [${property.pid}] ${property.title}.`
+                )}
                 target="_blank"
                 rel="noopener noreferrer nofollow"
                 onClick={(e) => e.stopPropagation()}
                 className="p-2 rounded-lg bg-emerald-50 hover:bg-emerald-500 hover:text-white text-emerald-700 border border-emerald-300 hover:border-emerald-500 transition-colors shrink-0"
-                title="Chat with Agent on WhatsApp"
-                aria-label="WhatsApp"
+                title="Chat with Owner on WhatsApp"
+                aria-label="WhatsApp Owner"
             >
                 <WhatsApp className="w-4 h-4" />
             </a>
             <a
-                href={getCallUrl(property.agent.phone)}
+                href={getCallUrl(siteConfig.officePhone)}
                 onClick={(e) => e.stopPropagation()}
                 className="p-2 rounded-lg bg-neutral-100 hover:bg-neutral-900 hover:text-white text-neutral-700 border border-neutral-200 transition-colors shrink-0"
-                title="Call Owner / Agent"
-                aria-label="Call agent"
+                title="Call Geouthpex Concept"
+                aria-label="Call Owner"
             >
                 <Phone className="w-4 h-4" />
             </a>
@@ -224,16 +217,25 @@ export const PropertyCard: React.FC<PropertyCardProps> = ({
 
     const specsGrid = (
         <div className="flex items-center gap-3 text-xs text-neutral-600 font-medium mt-3 pt-3 border-t border-neutral-100">
-            <span className="flex items-center gap-1">
-                <Bed className="w-3.5 h-3.5 text-neutral-400" />
-                {property.bedrooms} Beds
-            </span>
-            <span>•</span>
-            <span className="flex items-center gap-1">
-                <Bath className="w-3.5 h-3.5 text-neutral-400" />
-                {property.bathrooms} Baths
-            </span>
-            {property.areaSqM && (
+            {property.bedrooms > 0 ? (
+                <>
+                    <span className="flex items-center gap-1">
+                        <Bed className="w-3.5 h-3.5 text-neutral-400" />
+                        {property.bedrooms} Beds
+                    </span>
+                    <span>•</span>
+                    <span className="flex items-center gap-1">
+                        <Bath className="w-3.5 h-3.5 text-neutral-400" />
+                        {property.bathrooms} Baths
+                    </span>
+                </>
+            ) : (
+                <span className="flex items-center gap-1 text-emerald-700 font-semibold">
+                    <ShieldCheck className="w-3.5 h-3.5" />
+                    {property.titleDocument || 'Verified Title'}
+                </span>
+            )}
+            {property.areaSqM ? (
                 <>
                     <span>•</span>
                     <span className="flex items-center gap-1">
@@ -241,7 +243,7 @@ export const PropertyCard: React.FC<PropertyCardProps> = ({
                         {property.areaSqM}m²
                     </span>
                 </>
-            )}
+            ) : null}
         </div>
     )
 
@@ -331,12 +333,9 @@ export const PropertyCard: React.FC<PropertyCardProps> = ({
                     </div>
 
                     <div className="mt-4 pt-3 flex items-center justify-between gap-3">
-                        <div className="flex items-center gap-2.5">
-                            {property.agent.avatar && <AgentAvatar src={property.agent.avatar} alt={property.agent.name} size={32} />}
-                            <div>
-                                <p className="text-xs font-bold text-neutral-800 leading-tight">{property.agent.name}</p>
-                                <p className="text-[10px] text-neutral-500">Agent</p>
-                            </div>
+                        <div className="flex items-center gap-1.5 text-xs font-semibold text-brand-primary">
+                            <ShieldCheck className="w-4 h-4 text-brand-accent shrink-0" />
+                            <span>Direct Owner • {siteConfig.name}</span>
                         </div>
                         {actionButtons}
                     </div>
@@ -420,10 +419,10 @@ export const PropertyCard: React.FC<PropertyCardProps> = ({
                 </div>
 
                 <div className="mt-4 pt-3 border-t border-neutral-100 flex items-center justify-between gap-2">
-                    <div className="flex items-center gap-2 truncate">
-                        {property.agent.avatar && <AgentAvatar src={property.agent.avatar} alt={property.agent.name} size={28} />}
-                        <span className="text-xs font-semibold text-neutral-800 truncate">
-                            {property.agent.name.split(' ')[0]}
+                    <div className="flex items-center gap-1.5 truncate">
+                        <ShieldCheck className="w-3.5 h-3.5 text-brand-accent shrink-0" />
+                        <span className="text-xs font-semibold text-neutral-700 truncate">
+                            Contact Owner
                         </span>
                     </div>
                     {actionButtons}

@@ -8,9 +8,9 @@ import { ArrowRight } from 'lucide-react'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-    title: 'About Us | Tbanj Apartment',
+    title: 'About Us | Geouthpex Concept',
     description:
-        'Learn about Tbanj Apartment — Nigeria\'s bespoke luxury real estate platform curating verified apartments, duplexes, penthouses, and shortlets across Lagos, Ibadan, Abuja and beyond.',
+        'Learn about Geouthpex Concept Nig. Ltd (BN: 7788245) — trusted Land Surveying, 2D/3D Architectural Design, Property Verification, Documentation, and Real Estate services in Nigeria.',
 }
 
 const About = () => {
@@ -22,11 +22,11 @@ const About = () => {
             <Team />
             <CTASection
                 kicker="Get In Touch"
-                title="Ready to Explore Verified Residences?"
-                subtitle="Browse our curated catalog or speak directly with our advisory team on WhatsApp."
+                title="Ready to Verify a Property or Start Your Project?"
+                subtitle="Browse our verified properties or speak directly with Geouthpex Concept on WhatsApp."
                 variant="dark"
                 primaryAction={{
-                    label: 'Explore All Apartments',
+                    label: 'Browse Properties',
                     href: '/apartments',
                     icon: <ArrowRight className="w-4 h-4" />,
                 }}

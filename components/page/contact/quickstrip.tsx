@@ -32,8 +32,8 @@ const QuickStrip = () => {
                             <Phone className="w-6 h-6 text-brand-accent" />
                         </div>
                         <div>
-                            <p className="text-[11px] uppercase font-bold tracking-wider text-neutral-400">Head Office Hotline</p>
-                            <p className="font-heading font-bold text-base text-white mt-0.5">Call Our Senior Desk</p>
+                            <p className="text-[11px] uppercase font-bold tracking-wider text-neutral-400">Primary Office Line</p>
+                            <p className="font-heading font-bold text-base text-white mt-0.5">Call Geouthpex Directly</p>
                             <p className="text-xs text-neutral-300">{siteConfig.officePhone}</p>
                         </div>
                     </a>
@@ -46,8 +46,8 @@ const QuickStrip = () => {
                             <Calendar className="w-6 h-6 text-emerald-400" />
                         </div>
                         <div>
-                            <p className="text-[11px] uppercase font-bold tracking-wider text-neutral-400">Shortlet Reservations</p>
-                            <p className="font-heading font-bold text-base text-white mt-0.5">24/7 Stays Desk</p>
+                            <p className="text-[11px] uppercase font-bold tracking-wider text-neutral-400">Survey &amp; Advisory Line</p>
+                            <p className="font-heading font-bold text-base text-white mt-0.5">Direct Support Line</p>
                             <p className="text-xs text-neutral-300">{siteConfig.supportPhone}</p>
                         </div>
                     </a>

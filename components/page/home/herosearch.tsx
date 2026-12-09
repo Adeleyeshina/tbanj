@@ -11,23 +11,22 @@ const purposes = [
 ]
 
 const locations = [
-    { value: 'all', label: 'All Prime Lagos Neighborhoods' },
-    { value: 'Ikoyi', label: 'Ikoyi (Waterfront & Diplomatic)' },
-    { value: 'Lekki Phase 1', label: 'Lekki Phase 1 (Prime Hub)' },
-    { value: 'Victoria Island', label: 'Victoria Island (Towers)' },
-    { value: 'Eko Atlantic', label: 'Eko Atlantic City' },
-    { value: 'Banana Island', label: 'Banana Island' },
-    { value: 'Ikeja GRA', label: 'Ikeja GRA (Mainland Luxury)' },
+    { value: 'all', label: 'All Verified Locations (Ibadan, Lagos & Beyond)' },
+    { value: 'Bodija', label: 'Bodija, Ibadan' },
+    { value: 'Moniya', label: 'Moniya District, Ibadan' },
+    { value: 'Akobo', label: 'Akobo, Ibadan' },
+    { value: 'Jericho', label: 'Jericho GRA, Ibadan' },
+    { value: 'Ikoyi', label: 'Ikoyi, Lagos' },
+    { value: 'Lekki Phase 1', label: 'Lekki Phase 1, Lagos' },
 ]
 
 const categories = [
-    { value: 'all', label: 'All Categories (Duplex, Flat, Villa)' },
-    { value: 'Apartment', label: 'Apartment' },
+    { value: 'all', label: 'All Categories (Land, Duplex, Apartment)' },
+    { value: 'Land / Layout', label: 'Land / Residential Layout' },
     { value: 'Duplex', label: 'Duplex' },
-    { value: 'Semi-Detached', label: 'Semi-Detached' },
+    { value: 'Apartment', label: 'Apartment' },
     { value: 'Terrace', label: 'Terrace' },
-    { value: 'Penthouse', label: 'Penthouse' },
-    { value: 'Shortlet', label: 'Shortlet' },
+    { value: 'Villa', label: 'Villa' },
 ]
 
 const HeroSearch = () => {

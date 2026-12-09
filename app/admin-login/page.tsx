@@ -50,7 +50,7 @@ const Login = () => {
                             Admin Sign In
                         </h1>
                         <p className="text-xs text-neutral-500">
-                            Secure access to the Tbanj Apartment management dashboard
+                            Secure access to the Geouthpex Concept management dashboard
                         </p>
                     </div>
                 </div>
@@ -74,7 +74,7 @@ const Login = () => {
                                 type="email"
                                 required
                                 autoComplete="email"
-                                placeholder="admin@tbanjapartment.com"
+                                placeholder="geouthpexconcept@gmail.com"
                                 value={email}
                                 onChange={(e) => setEmail(e.target.value)}
                                 className="w-full pl-10 pr-4 py-3 bg-neutral-50 border border-neutral-200 rounded-xl text-neutral-900 focus:outline-none focus:border-brand-primary placeholder-neutral-400"
@@ -150,7 +150,7 @@ const Login = () => {
                 <div className="pt-1 text-center">
                     <Link href="/" className="text-xs text-neutral-500 hover:text-neutral-800 font-semibold inline-flex items-center gap-1">
                         <span>←</span>
-                        <span>Return to Tbanj Apartment Website</span>
+                        <span>Return to Geouthpex Concept Website</span>
                     </Link>
                 </div>
 

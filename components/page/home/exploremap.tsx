@@ -1,7 +1,20 @@
+'use client'
 import React from 'react'
 import Link from 'next/link'
-import { Compass, MapPin } from 'lucide-react'
+import dynamic from 'next/dynamic'
+import { Compass } from 'lucide-react'
 import Container from '@/components/ui/container'
+// TODO: Replace static properties import with live backend API data once database is connected.
+import { properties } from '@/lib/data'
+
+const PropertyMap = dynamic(() => import('./propertymap'), {
+    ssr: false,
+    loading: () => (
+        <div className="h-80 sm:h-105 rounded-2xl bg-neutral-800 border border-white/10 flex items-center justify-center text-xs text-neutral-400">
+            Loading interactive property map...
+        </div>
+    ),
+})
 
 const ExploreMap = () => {
     return (
@@ -15,10 +28,10 @@ const ExploreMap = () => {
                                 <span>Geographic Exploration</span>
                             </div>
                             <h2 className="font-heading font-extrabold text-2xl sm:text-3xl text-white">
-                                Explore Lagos Properties on Interactive Map
+                                Explore Verified Locations Across Ibadan &amp; Lagos
                             </h2>
                             <p className="text-xs sm:text-sm text-neutral-400 mt-1 max-w-xl">
-                                Pinpoint apartments across Ikoyi, Lekki Phase 1, Victoria Island, and Eko Atlantic. Click any price pin to view details or trigger a direct WhatsApp chat.
+                                Pinpoint residential layouts and properties in Bodija, Moniya, Akobo, Jericho, Ikoyi, and Lekki Phase 1. Click any price pin to view details or chat on WhatsApp.
                             </p>
                         </div>
 
@@ -26,24 +39,11 @@ const ExploreMap = () => {
                             href="/apartments"
                             className="px-5 py-2.5 rounded-xl bg-brand-accent text-neutral-950 font-bold text-xs hover:brightness-95 transition-colors shrink-0 self-start md:self-auto"
                         >
-                            Open Full Apartment Explorer
+                            Explore All Properties
                         </Link>
                     </div>
 
-                    <div className="relative h-55 sm:h-105 rounded-2xl overflow-hidden border border-white/10">
-                        <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(30,58,138,0.25),transparent_60%)] bg-neutral-800" />
-                        <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-6">
-                            <div className="w-16 h-16 rounded-2xl bg-brand-primary/30 border border-brand-primary/50 flex items-center justify-center mb-4">
-                                <MapPin className="w-8 h-8 text-brand-accent" />
-                            </div>
-                            <h3 className="font-heading font-bold text-lg sm:text-xl text-neutral-200">
-                                Interactive map coming soon
-                            </h3>
-                            <p className="text-xs sm:text-sm text-neutral-500 mt-1 max-w-md">
-                                Pinpoint neighborhoods and browse live pricing across prime Lagos locations once our property database is live.
-                            </p>
-                        </div>
-                    </div>
+                    <PropertyMap properties={properties} />
                 </div>
             </Container>
         </section>

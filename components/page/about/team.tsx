@@ -5,22 +5,22 @@ import SectionHeading from '@/components/ui/section-heading'
 
 const team = [
     {
-        name: 'Tunde Banjoko',
-        role: 'Founder & Managing Director',
-        image: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80',
-        bio: 'Over 14 years pioneering prime residential developments and luxury shortlet hospitality across Nigeria.',
-    },
-    {
-        name: 'Simisola Adeleke',
-        role: 'Head of Acquisitions & Advisory',
-        image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80',
-        bio: 'Specialist in title vetting, Governors Consent verification, and high-yield real estate investments.',
-    },
-    {
-        name: 'Emeka Nwosu',
-        role: 'Client Concierge & Shortlet Lead',
+        name: 'Usman Taiwo Outhman',
+        role: 'Principal Surveyor & Managing Director',
         image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80',
-        bio: 'Ensuring seamless physical inspections, guest arrivals, and executive lifestyle management.',
+        bio: 'Leading Geouthpex Concept Nig. Ltd (BN: 7788245) in land surveying, title verification, architectural design, and real estate advisory.',
+    },
+    {
+        name: 'Surveying & Charting Desk',
+        role: 'Land Verification & Survey Plans',
+        image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80',
+        bio: 'Specialists in pre-purchase land verification, government acquisition checks, boundary demarcation, and registered survey plans.',
+    },
+    {
+        name: 'Architecture & Project Desk',
+        role: '2D/3D Design & Site Supervision',
+        image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80',
+        bio: 'Delivering functional building designs, structural approvals, and transparent project supervision from planning to completion.',
     },
 ]
 
@@ -29,9 +29,9 @@ const Team = () => {
         <section className="pt-16 sm:pt-24">
             <Container>
                 <SectionHeading
-                    kicker="Leadership Team"
-                    title="Meet the Real Estate Executives"
-                    subtitle="Passionate industry professionals committed to delivering unmatched real estate advisory across Nigeria."
+                    kicker="Our Practice"
+                    title="Professional Surveying, Design &amp; Advisory"
+                    subtitle="Dedicated specialists committed to protecting your land, documentation, and real estate investments."
                     className="mb-12"
                 />
 

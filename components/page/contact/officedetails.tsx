@@ -6,7 +6,7 @@ const OfficeDetails = () => {
     return (
         <div className="bg-white p-6 sm:p-8 rounded-3xl border border-neutral-200 shadow-sm space-y-6">
             <h3 className="font-heading font-bold text-xl text-neutral-900 pb-3 border-b border-neutral-100">
-                Corporate Office & Concierge
+                Corporate Office ({siteConfig.bnNumber})
             </h3>
 
             <div className="space-y-4 text-xs sm:text-sm">
@@ -33,7 +33,7 @@ const OfficeDetails = () => {
                         <Phone className="w-4 h-4" />
                     </div>
                     <div>
-                        <p className="font-bold text-neutral-900">Call the Senior Desk</p>
+                        <p className="font-bold text-neutral-900">Call / WhatsApp Lines</p>
                         <a
                             href={getCallUrl(siteConfig.officePhone)}
                             className="text-neutral-600 mt-0.5 block hover:text-brand-primary transition-colors"
@@ -45,12 +45,6 @@ const OfficeDetails = () => {
                             className="text-neutral-600 block hover:text-brand-primary transition-colors"
                         >
                             {siteConfig.supportPhone}
-                        </a>
-                        <a
-                            href={getCallUrl(siteConfig.officePhoneUK)}
-                            className="text-neutral-600 block hover:text-brand-primary transition-colors"
-                        >
-                            {siteConfig.officePhoneUK} (International)
                         </a>
                     </div>
                 </div>

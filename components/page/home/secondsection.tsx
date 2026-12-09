@@ -9,25 +9,25 @@ const Secondsection = () => {
             <p className="font-heading font-extrabold text-2xl sm:text-3xl text-brand-primary">
               <CountUp end={100} suffix="%" />
             </p>
-            <p className="text-xs font-semibold text-neutral-600 mt-1">Verified Property Titles</p>
+            <p className="text-xs font-semibold text-neutral-600 mt-1">Verified &amp; Charted Titles</p>
           </div>
           <div className="pt-3 md:pt-0">
             <p className="font-heading font-extrabold text-2xl sm:text-3xl text-brand-primary">
-              <CountUp end={500} suffix="+" />
+              <CountUp end={4} suffix=" Core" />
             </p>
-            <p className="text-xs font-semibold text-neutral-600 mt-1">Properties Across Nigeria</p>
+            <p className="text-xs font-semibold text-neutral-600 mt-1">Surveying, Design &amp; Title Services</p>
           </div>
           <div className="pt-3 md:pt-0">
             <p className="font-heading font-extrabold text-2xl sm:text-3xl text-brand-primary">
-              <CountUp end={15} suffix=" mins" />
+              <CountUp end={24} suffix="/7" />
             </p>
-            <p className="text-xs font-semibold text-neutral-600 mt-1">Average WhatsApp Response</p>
+            <p className="text-xs font-semibold text-neutral-600 mt-1">Direct Owner Support</p>
           </div>
           <div className="pt-3 md:pt-0">
             <p className="font-heading font-extrabold text-2xl sm:text-3xl text-brand-primary">
               <CountUp end={4.9} decimals={1} suffix=" ★" />
             </p>
-            <p className="text-xs font-semibold text-neutral-600 mt-1">Client Satisfaction Rating</p>
+            <p className="text-xs font-semibold text-neutral-600 mt-1">Client Trust Rating</p>
           </div>
         </div>
       </section>

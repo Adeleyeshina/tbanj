@@ -24,27 +24,29 @@ interface AdminPropertyFormProps {
 }
 
 const NEIGHBORHOODS = [
+    'Bodija',
+    'Moniya',
+    'Akobo',
+    'Jericho',
+    'Oluyole',
     'Ikoyi',
     'Lekki Phase 1',
     'Victoria Island',
-    'Eko Atlantic',
-    'Banana Island',
     'Ikeja GRA',
-    'Wuse 2',
     'Maitama',
-    'Gwarinpa',
 ]
 
 const NEIGHBORHOOD_COORDS: Record<string, { lat: number; lng: number }> = {
+    'Bodija': { lat: 7.4209, lng: 3.9143 },
+    'Moniya': { lat: 7.5197, lng: 3.9136 },
+    'Akobo': { lat: 7.4345, lng: 3.9478 },
+    'Jericho': { lat: 7.3924, lng: 3.8686 },
+    'Oluyole': { lat: 7.3589, lng: 3.8565 },
     'Ikoyi': { lat: 6.4531, lng: 3.435 },
     'Lekki Phase 1': { lat: 6.4474, lng: 3.4723 },
     'Victoria Island': { lat: 6.4281, lng: 3.4219 },
-    'Eko Atlantic': { lat: 6.4172, lng: 3.4095 },
-    'Banana Island': { lat: 6.46, lng: 3.447 },
     'Ikeja GRA': { lat: 6.5925, lng: 3.3562 },
-    'Wuse 2': { lat: 9.0765, lng: 7.3986 },
     'Maitama': { lat: 9.0814, lng: 7.4958 },
-    'Gwarinpa': { lat: 9.0862, lng: 7.4337 },
 }
 
 const emptyForm = (): FormData => ({
@@ -68,12 +70,6 @@ const emptyForm = (): FormData => ({
     features: [],
     titleDocument: "Governor's Consent",
     furnishing: 'Semi-Furnished',
-    agent: {
-        name: '',
-        avatar: '',
-        whatsapp: '',
-        phone: '',
-    },
 })
 
 const AdminPropertyForm: React.FC<AdminPropertyFormProps> = ({
@@ -165,19 +161,6 @@ const AdminPropertyForm: React.FC<AdminPropertyFormProps> = ({
             set('features', [...features, customFeature.trim()])
             setCustomFeature('')
         }
-    }
-
-    const handleAvatarUpload = (e: React.ChangeEvent<HTMLInputElement>) => {
-        const file = e.target.files?.[0]
-        if (!file) return
-        if (!file.type.startsWith('image/')) return
-        const reader = new FileReader()
-        reader.onload = (event) => {
-            if (event.target?.result)
-                set('agent', { ...form.agent, avatar: event.target.result as string })
-        }
-        reader.readAsDataURL(file)
-        e.target.value = ''
     }
 
     const onNeighborhoodChange = (value: string) => {
@@ -590,63 +573,10 @@ const AdminPropertyForm: React.FC<AdminPropertyFormProps> = ({
                 </div>
             </div>
 
-            {/* 7. Agent */}
+            {/* 7. Visibility */}
             <div className="space-y-4 pt-4 border-t border-neutral-100">
-                {sectionHead('7', 'Assigned Manager & WhatsApp Hotline')}
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-                    <div>
-                        <label className={labelCls}>Manager Name</label>
-                        <input
-                            type="text"
-                            value={form.agent.name}
-                            onChange={(e) => set('agent', { ...form.agent, name: e.target.value })}
-                            className={inputCls}
-                        />
-                    </div>
-                    <div>
-                        <label className={labelCls}>Call Phone Number</label>
-                        <input
-                            type="tel"
-                            value={form.agent.phone}
-                            onChange={(e) => set('agent', { ...form.agent, phone: e.target.value })}
-                            className={inputCls}
-                        />
-                    </div>
-                    <div>
-                        <label className={labelCls}>WhatsApp (digits only)</label>
-                        <input
-                            type="tel"
-                            value={form.agent.whatsapp}
-                            onChange={(e) => set('agent', { ...form.agent, whatsapp: e.target.value })}
-                            className={inputCls}
-                        />
-                    </div>
-                </div>
-
-                <div className="pt-2 flex flex-col sm:flex-row sm:items-center gap-4 bg-neutral-50 p-3 rounded-2xl border border-neutral-200">
-                    <div className="w-12 h-12 rounded-full overflow-hidden border-2 border-brand-primary shrink-0 bg-neutral-200">
-                        {form.agent.avatar ? (
-                            <img src={form.agent.avatar} alt={form.agent.name} className="w-full h-full object-cover" />
-                        ) : (
-                            <div className="w-full h-full flex items-center justify-center text-neutral-400">
-                                <ImageIcon className="w-5 h-5" />
-                            </div>
-                        )}
-                    </div>
-                    <div className="flex-1 space-y-1">
-                        <p className="text-xs font-bold text-neutral-800">Manager Profile Picture</p>
-                        <p className="text-[11px] text-neutral-500">Upload portrait from device or paste image URL</p>
-                    </div>
-                    <div className="flex items-center gap-2">
-                        <label className="cursor-pointer px-3 py-1.5 bg-white border border-neutral-300 hover:border-neutral-400 rounded-xl text-xs font-bold text-neutral-800 transition-all flex items-center gap-1.5">
-                            <Upload className="w-3.5 h-3.5 text-brand-primary" />
-                            <span>Upload Photo</span>
-                            <input type="file" accept="image/*" onChange={handleAvatarUpload} className="hidden" />
-                        </label>
-                    </div>
-                </div>
-
-                <div className="flex items-center gap-2 pt-2">
+                {sectionHead('7', 'Homepage Visibility')}
+                <div className="flex items-center gap-2 pt-1">
                     <input
                         type="checkbox"
                         id="featured-check"
@@ -655,7 +585,7 @@ const AdminPropertyForm: React.FC<AdminPropertyFormProps> = ({
                         className="w-4 h-4 rounded text-brand-primary focus:ring-brand-primary"
                     />
                     <label htmlFor="featured-check" className="text-xs font-bold text-neutral-800 cursor-pointer">
-                        Feature on Homepage Carousel &amp; Top Spot
+                        Feature on Homepage &amp; Top Spot
                     </label>
                 </div>
             </div>

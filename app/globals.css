@@ -4,22 +4,22 @@
 @layer base {
   :root {
 
-    --color-primary: #1E3A8A;        
-    --color-primary-hover: #172554;  
-    --color-primary-light: #eff6ff; 
-    --color-primary-subtle: #bfdbfe;
-    --color-primary-rgb: 30, 58, 138;
+    --color-primary: #0B2559;
+    --color-primary-hover: #07193D;
+    --color-primary-light: #eef4ff;
+    --color-primary-subtle: #c7d9fc;
+    --color-primary-rgb: 11, 37, 89;
 
-    --color-accent: #D97706;         
-    --color-accent-hover: #b45309;   
-    --color-accent-light: #fef3c7;   
-    --color-accent-rgb: 217, 119, 6;
+    --color-accent: #D4941A;
+    --color-accent-hover: #B47B10;
+    --color-accent-light: #fef6e6;
+    --color-accent-rgb: 212, 148, 26;
 
-    --color-dark: #0f172a;           
-    --color-dark-surface: #1e293b;
-    --color-whatsapp: #25D366;       
+    --color-dark: #071430;
+    --color-dark-surface: #0f172a;
+    --color-whatsapp: #25D366;
     --color-whatsapp-hover: #1eb857;
-    --color-call: #1E3A8A;         
+    --color-call: #0B2559;
 
     --font-family-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
     --font-family-display: 'Outfit', 'Plus Jakarta Sans', system-ui, sans-serif;

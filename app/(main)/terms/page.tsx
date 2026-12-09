@@ -6,11 +6,11 @@ import { siteConfig } from '@/lib/site-config'
 const sections = [
     {
         title: 'Acceptance of Terms',
-        body: 'By accessing or using the Tbanj Apartment website, you agree to be bound by these Terms of Service and all applicable laws. If you do not agree with any part of these terms, please discontinue use of the website.',
+        body: 'By accessing or using the Geouthpex Concept website, you agree to be bound by these Terms of Service and all applicable laws. If you do not agree with any part of these terms, please discontinue use of the website.',
     },
     {
         title: 'Nature of Services',
-        body: 'Tbanj Apartment connects prospective tenants and buyers with verified luxury apartments, duplexes, and shortlets across Nigeria. We facilitate property showings, shortlet reservations, and ownership/acquisition advisory. Our listings are provided for informational purposes and are subject to availability.',
+        body: 'Geouthpex Concept Nig. Ltd (BN: 7788245) provides land surveying, registered survey plan preparation, pre-purchase property verification, 2D/3D architectural design, project supervision, property documentation, and real estate sales/advisory services across Nigeria.',
     },
     {
         title: 'Property Information Accuracy',
@@ -26,11 +26,11 @@ const sections = [
     },
     {
         title: 'Use of Content',
-        body: 'All content on this website, including photographs, videos, descriptions, logos, and brand assets, is the property of Tbanj Apartment unless otherwise stated. You may not reproduce, distribute, or commercialise this content without prior written permission.',
+        body: 'All content on this website, including photographs, survey layouts, descriptions, logos, and brand assets, is the property of Geouthpex Concept Nig. Ltd unless otherwise stated. You may not reproduce, distribute, or commercialise this content without prior written permission.',
     },
     {
         title: 'Limitation of Liability',
-        body: 'To the fullest extent permitted by law, Tbanj Apartment shall not be liable for any indirect, incidental, or consequential damages arising from your use of, or inability to use, our website or services, including any reliance on property information provided.',
+        body: 'To the fullest extent permitted by law, Geouthpex Concept shall not be liable for any indirect, incidental, or consequential damages arising from your use of, or inability to use, our website or services, including any reliance on property information provided.',
     },
     {
         title: 'Governing Law',
@@ -43,9 +43,9 @@ const sections = [
 ]
 
 export const metadata = {
-    title: 'Terms of Service | Tbanj Apartment',
+    title: 'Terms of Service | Geouthpex Concept',
     description:
-        'The terms and conditions governing your use of the Tbanj Apartment website and its real estate and shortlet services in Nigeria.',
+        'The terms and conditions governing your use of the Geouthpex Concept website and our surveying, architectural, documentation, and real estate services in Nigeria.',
 }
 
 const TermsOfService = () => {
@@ -54,7 +54,7 @@ const TermsOfService = () => {
             <PageHero
                 kicker="Legal"
                 title="Terms of Service"
-                subtitle="Please read these terms carefully before using our website and services. They govern your relationship with Tbanj Apartment."
+                subtitle="Please read these terms carefully before using our website and services. They govern your relationship with Geouthpex Concept."
             />
             <section className="py-16 sm:py-20">
                 <LegalPageContent sections={sections} />

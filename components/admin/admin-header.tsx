@@ -16,7 +16,7 @@ const AdminHeader: React.FC<AdminHeaderProps> = ({ onLogout }) => {
                 <div className="min-w-0">
                     <div className="flex flex-wrap items-center gap-2">
                         <h1 className="font-heading font-extrabold text-lg sm:text-2xl text-neutral-900">
-                            Tbanj Apartment Admin Console
+                            Geouthpex Concept Admin Console
                         </h1>
                         <span className="px-2.5 py-0.5 rounded-md bg-emerald-100 text-emerald-800 text-[11px] font-bold whitespace-nowrap">
                             Live Backend Mode

@@ -7,28 +7,28 @@ import SectionHeading from '@/components/ui/section-heading'
 
 const neighborhoods = [
     {
-        name: 'Ikoyi',
-        count: 42,
-        image: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=80',
-        description: 'Diplomatic enclave, upscale waterfront residences & colonial charm.',
-    },
-    {
-        name: 'Lekki Phase 1',
-        count: 58,
+        name: 'Bodija, Ibadan',
+        count: 18,
         image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80',
-        description: 'Vibrant lifestyle hub with modern duplexes, cafes & nightlife.',
+        description: 'Our corporate base at Joke Plaza — prime residential & commercial corridor in Ibadan.',
     },
     {
-        name: 'Victoria Island',
-        count: 36,
-        image: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80',
-        description: 'Financial metropolis and high-rise luxury towers overlooking the Atlantic.',
-    },
-    {
-        name: 'Eko Atlantic',
+        name: 'Moniya District',
         count: 24,
-        image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80',
-        description: 'The future of coastal African luxury with world-class infrastructure.',
+        image: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80',
+        description: 'Fast-growing residential layouts and affordable verified plots along Moniya/Iseyin Road.',
+    },
+    {
+        name: 'Akobo & Jericho',
+        count: 15,
+        image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80',
+        description: 'Serene residential estates, heritage villas, and high-appreciation development plots.',
+    },
+    {
+        name: 'Ikoyi & Lekki, Lagos',
+        count: 12,
+        image: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80',
+        description: 'Verified apartments, terraces, and high-yield real estate investments in Lagos.',
     },
 ]
 
@@ -37,9 +37,9 @@ const Neighborhoods = () => {
         <section className="py-16 sm:py-24">
             <Container>
                 <SectionHeading
-                    kicker="Prime Enclaves"
-                    title="Explore Prime Lagos Neighborhoods"
-                    subtitle="From serene waterfronts to vibrant urban corridors, find the exact neighborhood suited to your lifestyle."
+                    kicker="Key Corridors"
+                    title="Explore Verified Locations"
+                    subtitle="From rapidly developing Ibadan layouts to prime Lagos residential estates, every property is charted and verified."
                     className="mb-10"
                 />
 

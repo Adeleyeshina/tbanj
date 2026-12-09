@@ -4,20 +4,20 @@ import { HelpCircle, ChevronDown } from 'lucide-react'
 
 const faqs = [
     {
-        q: 'How do physical and virtual property inspections work?',
-        a: 'Physical viewings are hosted by a verified Tbanj Apartment property advisor. For clients residing abroad (UK, US, Canada, etc.), we also provide live high-definition WhatsApp video walkthroughs.',
+        q: 'Why should I verify land with Geouthpex Concept before paying?',
+        a: 'A purchase agreement and payment receipt alone do not guarantee ownership. We verify ownership status, government acquisition/encumbrances, survey plan authenticity, and boundary details before you pay.',
     },
     {
-        q: 'Are there any hidden fees or agency charges for booking an inspection?',
-        a: 'Standard physical inspections for our listed apartments and shortlets are completely free of charge. You only pay when you finalize a lease or purchase contract.',
+        q: 'What does your registered survey plan preparation cover?',
+        a: 'We conduct accurate field surveying with modern equipment, prepare genuine registered survey plans, handle land charting and title searches, and assist with property documentation regularization.',
     },
     {
-        q: 'What documents are required to book a luxury shortlet?',
-        a: 'For shortlet bookings, a valid government-issued photo ID (International Passport, NIMC, or Drivers License) and payment confirmation are required prior to access code clearance.',
+        q: 'Do you handle architectural designs and construction supervision?',
+        a: 'Yes. We provide 2D/3D architectural and structural designs, building plan approvals, interior visualization, and end-to-end project supervision and management.',
     },
     {
-        q: 'Can you help verify the title of a property before I make an offer?',
-        a: 'Yes, our legal advisory team conducts comprehensive searches at the Lagos State Lands Bureau (Alausa) to verify Governors Consent, Certificate of Occupancy (C of O), or Gazette status.',
+        q: 'How do I contact the owner for a listed land or property?',
+        a: 'Every listing on our website connects directly to Geouthpex Concept via WhatsApp, phone call, or our consultation booking form—no third-party marketers or middlemen.',
     },
 ]
 
