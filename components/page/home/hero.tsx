@@ -24,9 +24,12 @@ const Hero = () => {
             <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-20 lg:py-24 text-center lg:text-left flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-12">
                 {/* Left Headline */}
                 <div className="w-full max-w-2xl space-y-5 sm:space-y-6 text-white">
-                    <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-xs font-semibold text-brand-accent">
-                        <Sparkles className="w-3.5 h-3.5" />
-                        <span>Surveying • Architecture • Property Documentation • Real Estate</span>
+                    <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-[10px] sm:text-xs font-semibold text-brand-accent whitespace-nowrap">
+                        <Sparkles className="w-3.5 h-3.5 shrink-0" />
+                        <span>
+                            Surveying • Architecture
+                            <span className="hidden sm:inline"> • Property Documentation</span> • Real Estate
+                        </span>
                     </div>
 
                     <h1 className="font-heading font-extrabold text-3xl sm:text-5xl lg:text-6xl tracking-tight leading-[1.15] text-white">

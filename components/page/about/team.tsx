@@ -8,7 +8,7 @@ const team = [
         name: 'Usman Taiwo Outhman',
         role: 'Principal Surveyor & Managing Director',
         image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80',
-        bio: 'Leading Geouthpex Concept Nig. Ltd (BN: 7788245) in land surveying, title verification, architectural design, and real estate advisory.',
+        bio: 'Leading Geouthpex Concept Nig. Ltd in land surveying, title verification, architectural design, and real estate advisory.',
     },
     {
         name: 'Surveying & Charting Desk',

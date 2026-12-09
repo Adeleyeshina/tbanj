@@ -6,7 +6,7 @@ const OfficeDetails = () => {
     return (
         <div className="bg-white p-6 sm:p-8 rounded-3xl border border-neutral-200 shadow-sm space-y-6">
             <h3 className="font-heading font-bold text-xl text-neutral-900 pb-3 border-b border-neutral-100">
-                Corporate Office ({siteConfig.bnNumber})
+                Corporate Office &amp; Consultation
             </h3>
 
             <div className="space-y-4 text-xs sm:text-sm">

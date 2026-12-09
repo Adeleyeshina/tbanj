@@ -26,7 +26,8 @@ const Select = React.forwardRef<HTMLSelectElement, SelectProps>((
             <select
                 ref={ref}
                 className={cn(
-                    'w-full pl-9 pr-4 py-2.5 bg-neutral-50 border border-neutral-200 rounded-xl text-xs font-semibold text-neutral-800 focus:outline-none focus:border-brand-primary transition-colors',
+                    'w-full pr-4 py-2.5 bg-neutral-50 border border-neutral-200 rounded-xl text-xs font-semibold text-neutral-800 focus:outline-none focus:border-brand-primary transition-colors',
+                    Icon ? 'pl-9' : 'pl-3.5',
                     className
                 )}
                 {...props}

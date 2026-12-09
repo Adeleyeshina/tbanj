@@ -11,7 +11,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
     title: 'Geouthpex Concept | Surveying, Architecture, Documentation & Real Estate',
     description:
-        'Geouthpex Concept Nig. Ltd (BN: 7788245) — Genuine land surveying, registered survey plans, 2D/3D architectural design, property verification, and real estate investment in Nigeria.',
+        'Geouthpex Concept Nig. Ltd — Genuine land surveying, registered survey plans, 2D/3D architectural design, property verification, and real estate investment in Nigeria.',
 }
 
 const Home = () => {

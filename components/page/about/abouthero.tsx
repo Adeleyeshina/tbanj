@@ -5,7 +5,7 @@ import PageHero from '@/components/ui/page-hero'
 const AboutHero = () => {
     return (
         <PageHero
-            kicker="Geouthpex Concept Nig. Ltd (BN: 7788245)"
+            kicker="Geouthpex Concept Nig. Ltd"
             kickerIcon={<Sparkles className="w-3.5 h-3.5" />}
             title={
                 <>

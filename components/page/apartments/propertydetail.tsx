@@ -354,29 +354,29 @@ const PropertyDetail: React.FC<PropertyDetailProps> = ({ property }) => {
                             Property Overview & Title
                         </h3>
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 text-xs sm:text-sm">
-                            <div className="flex justify-between py-2 border-b border-neutral-100">
-                                <span className="text-neutral-500">Property Type</span>
-                                <span className="font-bold text-neutral-800">{property.type}</span>
+                            <div className="flex items-start justify-between gap-4 py-2.5 border-b border-neutral-100">
+                                <span className="text-neutral-500 shrink-0">Property Type</span>
+                                <span className="font-bold text-neutral-800 text-right">{property.type}</span>
                             </div>
-                            <div className="flex justify-between py-2 border-b border-neutral-100">
-                                <span className="text-neutral-500">Listing Purpose</span>
-                                <span className="font-bold text-neutral-800">{badge.label}</span>
+                            <div className="flex items-start justify-between gap-4 py-2.5 border-b border-neutral-100">
+                                <span className="text-neutral-500 shrink-0">Listing Purpose</span>
+                                <span className="font-bold text-neutral-800 text-right">{badge.label}</span>
                             </div>
-                            <div className="flex justify-between py-2 border-b border-neutral-100">
-                                <span className="text-neutral-500">Title Document</span>
-                                <span className="font-bold text-emerald-700">{property.titleDocument || "Governor's Consent"}</span>
+                            <div className="flex items-start justify-between gap-4 py-2.5 border-b border-neutral-100">
+                                <span className="text-neutral-500 shrink-0">Title Document</span>
+                                <span className="font-bold text-emerald-700 text-right">{property.titleDocument || "Governor's Consent"}</span>
                             </div>
-                            <div className="flex justify-between py-2 border-b border-neutral-100">
-                                <span className="text-neutral-500">Furnishing</span>
-                                <span className="font-bold text-neutral-800">{property.furnishing || 'Semi-Furnished'}</span>
+                            <div className="flex items-start justify-between gap-4 py-2.5 border-b border-neutral-100">
+                                <span className="text-neutral-500 shrink-0">Furnishing</span>
+                                <span className="font-bold text-neutral-800 text-right">{property.furnishing || 'Semi-Furnished'}</span>
                             </div>
-                            <div className="flex justify-between py-2 border-b border-neutral-100">
-                                <span className="text-neutral-500">Neighborhood</span>
-                                <span className="font-bold text-neutral-800">{property.neighborhood}</span>
+                            <div className="flex items-start justify-between gap-4 py-2.5 border-b border-neutral-100">
+                                <span className="text-neutral-500 shrink-0">Neighborhood</span>
+                                <span className="font-bold text-neutral-800 text-right">{property.neighborhood}</span>
                             </div>
-                            <div className="flex justify-between py-2 border-b border-neutral-100">
-                                <span className="text-neutral-500">Property ID</span>
-                                <span className="font-mono font-bold text-neutral-800">{property.pid}</span>
+                            <div className="flex items-start justify-between gap-4 py-2.5 border-b border-neutral-100">
+                                <span className="text-neutral-500 shrink-0">Property ID</span>
+                                <span className="font-mono font-bold text-neutral-800 text-right">{property.pid}</span>
                             </div>
                         </div>
                     </div>
@@ -486,8 +486,8 @@ const PropertyDetail: React.FC<PropertyDetailProps> = ({ property }) => {
                     {/* Mortgage Calculator */}
                     {property.purpose === 'for-sale' && (
                         <div className="bg-neutral-900 text-white p-6 sm:p-8 rounded-3xl space-y-6">
-                            <div className="flex items-center gap-3">
-                                <div className="w-10 h-10 rounded-xl bg-brand-accent text-neutral-950 flex items-center justify-center">
+                            <div className="flex items-start sm:items-center gap-3">
+                                <div className="w-10 h-10 rounded-xl bg-brand-accent text-neutral-950 flex items-center justify-center shrink-0">
                                     <Calculator className="w-5 h-5" />
                                 </div>
                                 <div>
@@ -512,7 +512,8 @@ const PropertyDetail: React.FC<PropertyDetailProps> = ({ property }) => {
                                         step="5"
                                         value={calcDownPaymentPercent}
                                         onChange={(e) => setCalcDownPaymentPercent(Number(e.target.value))}
-                                        className="w-full accent-brand-accent"
+                                        style={{ accentColor: 'var(--color-accent)' }}
+                                        className="w-full cursor-pointer"
                                     />
                                     <div className="text-xs font-bold text-brand-accent mt-1">
                                         {formatPrice((property.price * calcDownPaymentPercent) / 100)}
@@ -529,7 +530,8 @@ const PropertyDetail: React.FC<PropertyDetailProps> = ({ property }) => {
                                         step="1"
                                         value={calcInterestRate}
                                         onChange={(e) => setCalcInterestRate(Number(e.target.value))}
-                                        className="w-full accent-brand-accent"
+                                        style={{ accentColor: 'var(--color-accent)' }}
+                                        className="w-full cursor-pointer"
                                     />
                                     <div className="text-xs font-bold text-neutral-300 mt-1">{calcInterestRate}% per annum</div>
                                 </div>
@@ -544,7 +546,8 @@ const PropertyDetail: React.FC<PropertyDetailProps> = ({ property }) => {
                                         step="5"
                                         value={calcYears}
                                         onChange={(e) => setCalcYears(Number(e.target.value))}
-                                        className="w-full accent-brand-accent"
+                                        style={{ accentColor: 'var(--color-accent)' }}
+                                        className="w-full cursor-pointer"
                                     />
                                     <div className="text-xs font-bold text-neutral-300 mt-1">{calcYears} Years ({calcYears * 12} Months)</div>
                                 </div>
@@ -589,7 +592,7 @@ const PropertyDetail: React.FC<PropertyDetailProps> = ({ property }) => {
                                 </h4>
                                 <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-bold">
                                     <ShieldCheck className="w-3 h-3" />
-                                    {siteConfig.bnNumber}
+                                    Verified Owner
                                 </span>
                             </div>
                             <p className="text-[11px] text-neutral-500">

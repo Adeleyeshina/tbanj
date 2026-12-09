@@ -207,7 +207,7 @@ const Footer = () => {
                 {/* Bottom Bar */}
                 <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
                     <div>
-                        © {new Date().getFullYear()} Geouthpex Concept Nig. Ltd ({siteConfig.bnNumber}). All rights reserved.
+                        © {new Date().getFullYear()} Geouthpex Concept Nig. Ltd. All rights reserved.
                     </div>
 
                     <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2">

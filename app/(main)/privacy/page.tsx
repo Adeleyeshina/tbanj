@@ -42,7 +42,7 @@ const sections = [
 export const metadata = {
     title: 'Privacy Policy | Geouthpex Concept',
     description:
-        'Learn how Geouthpex Concept Nig. Ltd (BN: 7788245) collects, uses, and protects your personal information across our surveying, documentation, and real estate services.',
+        'Learn how Geouthpex Concept Nig. Ltd collects, uses, and protects your personal information across our surveying, documentation, and real estate services.',
 }
 
 const PrivacyPolicy = () => {
